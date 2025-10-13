@@ -39,5 +39,6 @@ form.addEventListener('submit', evt => {
     console.log(formData);
     localStorage.removeItem(localStorageKey);
     form.reset();
+    formData = JSON.parse('{"email":"","message":""}');
   }
 });
